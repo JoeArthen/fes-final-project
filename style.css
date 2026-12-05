@@ -13,24 +13,16 @@ body {
   max-width: 100vw;
   overflow-x: hidden;
 }
-
 .row {
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
 }
-.row.nav.row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
 .row__narrow {
   width: 100%;
   max-width: 1024px;
   margin: 0 auto;
 }
-
 .container {
   padding: 96px 0;
 }
@@ -266,16 +258,14 @@ btn__menu--close {
   top: 24px;
   right: 18px;
 }
-
 /*HEADER / ABOUT US*/
-
 section {
   padding: 0 32px;
 }
 header .row {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
 }
 .header__description {
   width: 40%;
@@ -419,6 +409,7 @@ header {
   line-height: 2;
   font-weight: 500;
 }
+
 .features__blob {
   transform: translateX(96px) translateY(192px) scaleX(1) scaleY(1);
   position: absolute;
@@ -537,7 +528,7 @@ header {
   position: absolute;
   bottom: -100px;
   left: 50%;
-  transform: translate(-50%);
+  transform: translateX(-50%);
   width: 10rem;
   height: 10rem;
   opacity: 0.8;
@@ -831,7 +822,6 @@ section #testimonials {
   padding-top: 6rem;
   padding-bottom: 6rem;
 }
-
 #testimonials .row {
   margin-left: auto;
   margin-right: auto;
@@ -884,7 +874,6 @@ section #testimonials {
   font-size: 16px;
   color: rgb(74 85 104);
 }
-
 .testimonial__bottom {
   display: flex;
   justify-content: space-between;
@@ -910,7 +899,7 @@ section #testimonials {
   display: flex;
   align-items: center;
 }
-.testimonial__svg {
+.testimonial__button svg {
   width: 16px;
   height: 16px;
 }
@@ -998,6 +987,7 @@ main {
 .start__button:nth-child(1) {
   background: #f56565;
   box-shadow:
+    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
     rgba(0, 0, 0, 0) 0px 0px 0px 0px,
     rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
     rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
@@ -1200,7 +1190,6 @@ footer {
   .plan__button {
     max-width: none;
   }
-
   .plan__bottom {
     padding-left: 2rem;
     padding-right: 2rem;
@@ -1211,7 +1200,6 @@ footer {
   .testimonials__description {
     width: calc(100% - 40%);
   }
-
   @media (max-width: 1024px) {
     .nav__links {
       display: none;
@@ -1277,7 +1265,6 @@ footer {
     .value {
       margin-top: 2.5rem;
     }
-
     .values__list {
       max-width: 20rem;
       flex-direction: column;
@@ -1286,7 +1273,6 @@ footer {
       flex-direction: column;
       align-items: center;
     }
-
     .plan {
       margin-right: 0px;
     }
@@ -1445,7 +1431,7 @@ footer {
     .section__title {
       font-size: 30px;
     }
-      #features .section__title,
+    #features .section__title,
     #pricing .section__title {
       font-size: 36px;
     }
