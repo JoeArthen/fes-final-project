@@ -200,7 +200,7 @@ nav {
     brightness(94%) contrast(115%);
 }
 .btn__menu--close {
-  position: fixed;
+  position: absolute;
   top: 24px;
   right: 18px;
 }
