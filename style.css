@@ -445,7 +445,7 @@ header {
 }
 .quality__description,
 .quality__img--wrapper {
-  width: 50%;
+  width: 60%;
 }
 .quality__img--wrapper {
   border-radius: 4px;
@@ -485,7 +485,7 @@ header {
 }
 .steps__description,
 .steps__img--wrapper {
-  width: 50%;
+  width: 60%;
 }
 .steps__img {
   z-index: 2;
